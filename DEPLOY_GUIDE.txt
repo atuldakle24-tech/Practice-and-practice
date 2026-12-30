@@ -1,0 +1,23 @@
+SPEED DRILL NEWGEN V69 — DEFAULT CLOUD & GITHUB PAGES DEPLOY
+============================================================
+Firebase Project : daily-practice-drill-new
+Project Number   : 165196271009
+App ID           : 1:165196271009:web:a124972048f2db31f1cfe0
+Firestore DB     : (default)
+Hosting Platform : GitHub Pages
+
+1. FIREBASE SETUP (daily-practice-drill-new):
+   - Go to Firestore Database -> Create database -> keep name as (default).
+   - Pick location: asia-south1 (Mumbai) -> Start in Test mode (or paste firestore.rules -> Publish).
+   - Under Project Settings -> Authentication (if enabled) -> Authorized domains:
+     add your GitHub Pages domain (e.g. YOUR_USERNAME.github.io).
+
+2. GITHUB PAGES DEPLOY:
+   - Upload all files from this folder directly to the root of your GitHub repository:
+     index.html, icon.png, manifest.json, sw.js, firestore.rules, .nojekyll, DEPLOY_GUIDE.txt
+   - In GitHub repo: Settings -> Pages -> Deploy from a branch -> main / (root) -> Save.
+   - Wait 1-2 minutes, then open your https://YOUR_USERNAME.github.io/REPO_NAME/ link.
+
+3. VERIFY:
+   - Hard-refresh once (or clear site data) so Service Worker updates cleanly.
+   - Green "● CLOUD LIVE" pill confirms live sync with daily-practice-drill-new / (default).
